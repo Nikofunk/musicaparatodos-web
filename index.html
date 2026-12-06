@@ -4,11 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Música para Todos Creator</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <style>
 /* VOICE occasion: a confident product launch for musicians who post videos
    IDEA a stage monitor at night: dark graphite, one jade light that says "on"
    PICTURE the real promo video playing inside a phone, next to the promise
-   COLOUR graphite ground, ivory ink, jade accent (#34dfa0), coral for video, lilac for score
+   COLOUR graphite ground, ivory ink, jade accent (#34dfa0) for Creator, coral for video, lilac for score;
+          the master logo keeps its own cyan, and cyan appears nowhere else
    TYPE Bebas Neue for display, Instrument Sans for text (the editor's own faces)
    LAYOUT laptop: promise left, phone right, steps as three columns below; phone: title, phone, buttons */
 @font-face{font-family:Bebas;src:url(bebas-neue-latin-400-normal.woff2) format("woff2");font-display:swap}
@@ -39,7 +41,10 @@ p{margin:0}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;margin-right:auto}
-.mark{width:34px;height:34px;border-radius:9px;background:var(--ac);color:#06130d;font:26px/34px Bebas,Impact,sans-serif;text-align:center;flex:none}
+.mark{width:auto;height:36px;flex:none}
+.brand .prod{color:var(--ac)}
+.foot-logo{height:96px;width:auto;flex:none}
+footer .brand{gap:16px}
 .brand small{display:block;font-weight:500;color:var(--mute);font-size:13px;line-height:1.1}
 .links{display:flex;gap:20px;font-size:15px;color:var(--mute)}
 .links a{text-decoration:none;padding:10px 0}
@@ -111,12 +116,12 @@ footer a:hover{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 @media (max-width:960px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}.links{display:none}}
 @media (max-width:760px){.hero,.feat,.faq,.head{grid-template-columns:minmax(0,1fr)}.steps,.who{grid-template-columns:minmax(0,1fr)}.hero .pic{order:2}.hero .copy{display:contents}.hero h1{order:1}.hero .lead{order:1}.hero .ctas{order:3;margin-top:4px}.hero .facts{order:4;margin-top:0}.step{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.step .shot{aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--line)}}
-@media (max-width:520px){.plans{grid-template-columns:minmax(0,1fr)}.step{display:flex}.step .shot{aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}nav .btn{display:none}.brand small{display:none}.gal{gap:10px}}
+@media (max-width:520px){.plans{grid-template-columns:minmax(0,1fr)}.step{display:flex}.step .shot{aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}nav .btn{display:none}.brand small:not(.prod){display:none}.gal{gap:10px}}
 </style>
 </head>
 <body>
 <nav aria-label="Principal"><div class="wrap">
- <a class="brand" href="#inicio"><span class="mark" aria-hidden="true">M</span><span>Música para Todos<small>Creator</small></span></a>
+ <a class="brand" href="#inicio"><img class="mark" src="logo_icon.png" alt="" width="33" height="36"><span>Música para Todos<small class="prod">Creator</small></span></a>
  <div class="links"><a href="#como">Cómo funciona</a><a href="#que">Qué puedes poner</a><a href="#precios">Precios</a><a href="#preguntas">Preguntas</a></div>
  <a class="btn pri" href="https://creator.musicaparatodos.app/">Probar gratis</a>
 </div></nav>
@@ -206,7 +211,7 @@ footer a:hover{color:var(--ink)}
 </div></section>
 
 <footer class="band" style="padding-block:28px"><div class="wrap">
- <a class="brand" href="#inicio" style="margin:0"><span class="mark" aria-hidden="true">M</span><span>Música para Todos<small>Creator es parte de Música para Todos</small></span></a>
+ <a class="brand" href="#inicio" style="margin:0"><img class="foot-logo" src="logo_mpt.png" alt="Música para Todos" width="84" height="96"><span><span class="prod">Creator</span><small>es un producto de Música para Todos</small></span></a>
  <div class="soc"><a href="https://www.tiktok.com/@musicaparatodosoficial">TikTok @musicaparatodosoficial</a><a href="https://www.instagram.com/musicaparatodosoficial_/">Instagram @musicaparatodosoficial_</a><span>somos.musicaparatodos@gmail.com</span></div>
 </div></footer>
 
