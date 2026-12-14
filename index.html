@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Música para Todos · Creator</title>
+<title>Música para Todos Creator · Tú tocas, Creator hace el resto</title>
 <meta name="description" content="Música para Todos crea herramientas para que cualquier músico pueda mostrar, entender y compartir lo que toca. Creator pone tu partitura, tab y acordes en tu video con un clic.">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
@@ -116,76 +116,81 @@ footer a:hover{color:var(--ink)}
  .stage{min-height:auto;align-items:stretch}.stage .copy{padding:120px 24px 32px}.stage::after{background:linear-gradient(0deg,rgba(10,10,11,.95) 30%,rgba(10,10,11,.45) 100%)}.about .logo{order:-1;width:180px}}
 @media (max-width:520px){.plans{grid-template-columns:minmax(0,1fr)}nav .btn{padding:0 16px}.brand span{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,summary::after{transition:none}}
+.hero2{padding-top:clamp(48px,7vw,96px)}
+.hero2 h1{font-size:clamp(44px,6vw,80px)}
+.bens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ben{background:var(--p1);border:1px solid #1f1f22;border-radius:22px;padding:28px}
+.ben svg{width:28px;height:28px;fill:none;stroke:var(--y);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:20px}
+.ben p{color:var(--mute);margin-top:6px;font-size:16px}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.reels figure{margin:0}
+.reels video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;border:1px solid #1f1f22;background:#000}
+.reels figcaption{margin-top:12px;font-size:15px;color:#d4d4d8}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--line)}
+.steps li{padding-top:24px}
+.steps span{font-size:14px;color:var(--dim)}
+.steps h3{margin-top:10px}
+.steps p{color:var(--mute);margin-top:6px;font-size:16px}
+@media (max-width:980px){.bens{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.bens,.steps{grid-template-columns:minmax(0,1fr)}.reels{grid-template-columns:repeat(3,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.reels figure{scroll-snap-align:start}.hero2 .phone{order:2}}
 </style>
 </head>
 <body>
 <nav aria-label="Principal"><div class="wrap">
  <a class="brand" href="#"><img src="logo_icon.png" alt="" width="28" height="30"><span>Música para Todos</span></a>
- <div class="links"><a href="#creator">Creator</a><a href="#como">Cómo funciona</a><a href="#precios">Precios</a><a href="#nosotros">Nosotros</a></div>
+ <div class="links"><a href="#beneficios">Beneficios</a><a href="#hecho">Hecho con Creator</a><a href="#precios">Precios</a><a href="#nosotros">Nosotros</a></div>
  <a class="btn w" href="https://creator.musicaparatodos.app/">Probar Creator</a>
 </div></nav>
 
-<header class="hero"><div class="wrap">
- <div class="stage">
-  <img class="ph" src="hero.jpg" alt="" aria-hidden="true">
-  <video id="bg" src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
-  <div class="copy">
-   <h1>Tu partitura, tab y acordes en tu video, en un clic</h1>
-   <p class="lead">Creator es la herramienta de Música para Todos para músicos que suben videos. Subes la foto o el PDF de tu partitura y aparece en tu video, siguiendo la música.</p>
-   <div class="ctas"><a class="btn y" href="https://creator.musicaparatodos.app/">Probar gratis</a><a class="btn o" href="#como">Ver cómo funciona</a></div>
-  </div>
+<header class="sec hero2"><div class="wrap split">
+ <div>
+  <div class="tagline"><span class="cmark" aria-hidden="true">C</span>Nuevo · Música para Todos Creator</div>
+  <h1>Tú tocas. Creator hace el resto.</h1>
+  <p class="lead" style="margin-top:24px">Graba con tu celular, agrega tu partitura, tab o acordes con un clic y publica en TikTok, Reels o Shorts. Todo desde el navegador.</p>
+  <ul class="ticks">
+   <li>Conecta tu celular con un QR y graba con la cámara trasera a máxima resolución</li>
+   <li>Tus tomas llegan al computador sin cables</li>
+   <li>Partituras y tabs desde una foto, en movimiento con un clic</li>
+   <li>Acordes en tu video con un clic</li>
+   <li>Skins personalizados para tus videos</li>
+  </ul>
+  <div class="ctas"><a class="btn y" href="https://creator.musicaparatodos.app/">Probar gratis</a><a class="btn o" href="#como">Ver cómo funciona</a></div>
+ </div>
+ <div class="phone">
+  <video id="promo" src="hero_mix.mp4" poster="hero_mix.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Videos hechos con Creator: Stars, For eva y O come all ye faithful, con tab, partitura y acordes"></video>
+  <button class="snd" id="snd" type="button" aria-pressed="false">Activar sonido</button>
  </div>
 </div></header>
 
-<section id="creator" class="sec"><div class="wrap">
- <div class="split">
-  <div>
-   <div class="tagline"><span class="cmark" aria-hidden="true">C</span>Música para Todos Creator</div>
-   <h2>Tú tocas. Tu partitura se mueve sola.</h2>
-   <p class="lead" style="margin-top:20px">Sin keyframes y sin horas de edición. Sube tu video, agrega la partitura, la tab o los acordes, y exporta listo para TikTok, Reels o Shorts.</p>
-   <ul class="ticks">
-    <li>Partitura o tab desde una foto, un PDF o un archivo Guitar Pro</li>
-    <li>Acordes con diagrama para guitarra, bajo, piano o ukelele</li>
-    <li>Skins listas, o crea la tuya con tus colores</li>
-    <li>Funciona en el navegador, sin instalar nada</li>
-   </ul>
-   <div class="ctas"><a class="btn y" href="https://creator.musicaparatodos.app/">Abrir Creator</a></div>
-  </div>
-  <div class="phone">
-   <video id="promo" src="promo.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video de muestra: Shape of You en guitarra con la tab y los acordes sincronizados, y cómo se hace en Creator"></video>
-   <button class="snd" id="snd" type="button" aria-pressed="false">Activar sonido</button>
-  </div>
+<section id="beneficios" class="sec" style="padding-top:0"><div class="wrap">
+ <div class="head"><h2>Todo para grabar, editar y publicar tu música</h2><p class="lead">Desde la toma hasta el video terminado, sin salir de Creator.</p></div>
+ <div class="bens">
+  <div class="ben"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg><h3>Tu celular es tu cámara</h3><p>Escanea un QR y graba con la cámara trasera de tu celular, a máxima resolución.</p></div>
+  <div class="ben"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg><h3>Sin cables</h3><p>Lo que grabas llega directo al editor. No tienes que pasar archivos a mano.</p></div>
+  <div class="ben"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 10h18M3 14h18M3 18h18"/><circle cx="8" cy="14" r="2"/><path d="M10 14V5"/></svg><h3>De foto a partitura en movimiento</h3><p>Sube una foto o un PDF de tu partitura o tab y avanza sola con la música.</p></div>
+  <div class="ben"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 8h14M5 13h14M10 3v18M14 3v18"/><circle cx="12" cy="10.5" r="1.3"/></svg><h3>Acordes en un clic</h3><p>372 acordes con diagrama para guitarra, bajo, piano y ukelele, o crea los tuyos.</p></div>
+  <div class="ben"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.2"/><circle cx="12" cy="7.5" r="1.2"/><circle cx="15.5" cy="10" r="1.2"/><path d="M12 21a3 3 0 0 1 0-6h2"/></svg><h3>Tu propio estilo</h3><p>Skins listas o personalizadas con tus colores para tus videos.</p></div>
+  <div class="ben"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg><h3>Listo para publicar</h3><p>Exporta en vertical u horizontal para TikTok, Reels y Shorts.</p></div>
  </div>
- <div class="stats" style="margin-top:clamp(64px,8vw,112px)">
-  <div><b>372</b><span>acordes con diagrama</span></div>
-  <div><b>8</b><span>skins para partitura, tab y acordes</span></div>
-  <div><b>14</b><span>estilos de texto</span></div>
-  <div><b>9:16 y 16:9</b><span>vertical u horizontal</span></div>
+</div></section>
+
+<section id="hecho" class="sec" style="padding-top:0"><div class="wrap">
+ <div class="head"><h2>Hecho con Creator</h2><p class="lead">Videos reales, grabados con el celular y editados en minutos.</p></div>
+ <div class="reels">
+  <figure><video src="v_foreva.mp4" poster="v_foreva.jpg" muted loop playsinline preload="none" aria-label="For eva de Camilo en guitarra acústica con acordes"></video><figcaption>For eva · acordes</figcaption></figure>
+  <figure><video src="v_stars.mp4" poster="v_stars.jpg" muted loop playsinline preload="none" aria-label="Stars de Switchfoot con tab y acordes"></video><figcaption>Stars · tab y acordes</figcaption></figure>
+  <figure><video src="v_ocome.mp4" poster="v_ocome.jpg" muted loop playsinline preload="none" aria-label="O come all ye faithful, solo con partitura y tab"></video><figcaption>O come all ye faithful · partitura y tab</figcaption></figure>
  </div>
 </div></section>
 
 <section id="como" class="sec" style="padding-top:0"><div class="wrap">
- <div class="head"><h2>De tu toma al video terminado, en tres pasos</h2><p class="lead">Todo pasa en tu navegador. Tu video no se sube a ningún servidor.</p></div>
- <div class="cards">
-  <article class="card"><div class="shot"><img src="step1.jpg" alt="Editor de Creator con el video cargado" loading="lazy"></div><div class="txt"><div class="n">01</div><h3>Sube tu video</h3><p>Elige vertical u horizontal y una plantilla de 1, 2 o 3 videos.</p></div></article>
-  <article class="card"><div class="shot"><img src="sc_paper.jpg" alt="Partitura sobre el video de guitarra" loading="lazy"></div><div class="txt"><div class="n">02</div><h3>Agrega tu partitura o tab</h3><p>Foto, PDF o Guitar Pro. Aparece en tu video y avanza a tempo con la música.</p></div></article>
-  <article class="card"><div class="shot"><img src="sc_neon.jpg" alt="Tab con skin neón sobre el video" loading="lazy"></div><div class="txt"><div class="n">03</div><h3>Dale estilo y exporta</h3><p>Skin, acordes y textos. Ajusta con Estirar y exporta en MP4.</p></div></article>
- </div>
-</div></section>
-
-<section class="sec" style="padding-top:0"><div class="wrap">
- <div class="head"><h2>Todo lo que tu video necesita</h2><p class="lead">Partitura, tab, acordes y estilo en un solo editor.</p></div>
- <div class="gal">
-  <figure><img src="sc_paper.jpg" alt="Partitura en movimiento sobre el video" loading="lazy"><figcaption>Partitura desde foto o PDF</figcaption></figure>
-  <figure><img src="n_tab.jpg" alt="Tablatura sincronizada" loading="lazy"><figcaption>Tab de Guitar Pro</figcaption></figure>
-  <figure><img src="n_ch.jpg" alt="Acordes con diagrama" loading="lazy"><figcaption>Acordes con diagrama</figcaption></figure>
-  <figure><img src="skins.jpg" alt="La misma partitura con cuatro skins: papel, vidrio, neón y medianoche" loading="lazy"><figcaption>Skins</figcaption></figure>
- </div>
- <div class="feat">
-  <div><h3>Guitarristas y bajistas</h3><p>Covers, riffs y solos con la tab avanzando justo debajo de tus manos.</p></div>
-  <div><h3>Pianistas, violinistas y cantantes</h3><p>Tu partitura en pantalla, siguiendo lo que tocas compás a compás.</p></div>
-  <div><h3>Profesores de música</h3><p>Lecciones claras con tab, acordes y textos, todas con el mismo estilo.</p></div>
- </div>
+ <div class="head"><h2>Cómo funciona</h2><p class="lead">Cuatro pasos, todo en tu navegador.</p></div>
+ <ol class="steps">
+  <li><span>01</span><h3>Conecta tu celular</h3><p>Abre Creator en el computador y escanea el QR con tu celular.</p></li>
+  <li><span>02</span><h3>Graba</h3><p>Usa la cámara trasera a máxima resolución. La toma llega sola al editor.</p></li>
+  <li><span>03</span><h3>Agrega tu música</h3><p>Partitura o tab desde una foto, PDF o Guitar Pro, acordes y tu skin.</p></li>
+  <li><span>04</span><h3>Exporta</h3><p>En vertical u horizontal, listo para TikTok, Reels o Shorts.</p></li>
+ </ol>
 </div></section>
 
 <section id="precios" class="sec" style="padding-top:0"><div class="wrap">
@@ -202,6 +207,7 @@ footer a:hover{color:var(--ink)}
 <section id="preguntas" class="sec" style="padding-top:0"><div class="wrap faq">
  <h2>Preguntas frecuentes</h2>
  <div>
+  <details><summary>¿Cómo conecto mi celular?</summary><p>Abre Creator en el computador, pulsa Celular y escanea el QR con tu teléfono. Grabas con la cámara trasera y la toma llega al editor sin cables.</p></details>
   <details><summary>¿Tengo que instalar algo?</summary><p>No. Creator es una página web y funciona en Chrome, Edge y Safari, tanto en el computador como en el celular.</p></details>
   <details><summary>¿Qué archivos puedo usar?</summary><p>Videos de tu celular o cámara, tabs de Guitar Pro (.gp, .gp3 a .gp7, .gpx), partituras en imagen o PDF, tabs en texto ASCII, imágenes y audio en MP3, WAV, M4A, OGG o FLAC.</p></details>
   <details><summary>¿La tab suena encima de mi guitarra?</summary><p>Solo si quieres. Cada tab tiene su volumen y un botón para silenciarla, así en el video solo se oye lo que tocaste.</p></details>
@@ -244,9 +250,10 @@ footer a:hover{color:var(--ink)}
 
 <script>
 {
-const v=document.getElementById('promo'),b=document.getElementById('snd'),bg=document.getElementById('bg');
+const v=document.getElementById('promo'),b=document.getElementById('snd');
 b.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play().catch(()=>{})}b.textContent=v.muted?'Activar sonido':'Silenciar';b.setAttribute('aria-pressed',String(!v.muted))});
-if(matchMedia('(prefers-reduced-motion: reduce)').matches){[v,bg].forEach(e=>{e.removeAttribute('autoplay');e.pause()})}
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm){v.removeAttribute('autoplay');v.pause()}
+if(!rm&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()}),{threshold:.4});document.querySelectorAll('.reels video').forEach(x=>io.observe(x))}
 }
 </script>
 </body>
