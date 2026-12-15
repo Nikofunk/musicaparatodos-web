@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="376 176 552 568">
+<defs>
+<linearGradient id="g" x1="380" x2="700" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset=".55" stop-color="#00c4ff"/><stop offset=".78" stop-color="#fff"/></linearGradient>
+<clipPath id="in"><path d="M492 214H512Q538 214 557 227L618 270V650L557 693Q538 706 512 706H492Q416 706 416 630V290Q416 214 492 214Z"/></clipPath>
+<mask id="m"><rect x="0" y="0" width="2000" height="2000" fill="#fff"/><path d="M492 214H512Q538 214 557 227L618 270V650L557 693Q538 706 512 706H492Q416 706 416 630V290Q416 214 492 214Z" fill="#000"/><path d="M706 364L836 460L706 556Z" fill="#000" stroke="#000" stroke-width="24" stroke-linejoin="round"/></mask>
+</defs>
+<path d="M490 192H515Q545 192 572 211L884 432Q922 460 884 488L572 709Q545 728 515 728H490Q395 728 395 633V287Q395 192 490 192Z" fill="url(#g)" mask="url(#m)"/>
+<g clip-path="url(#in)">
+<path d="M458 180V740M514 180V740" stroke="#fff" stroke-width="11"/>
+<path d="M570 180V740" stroke="#00c4ff" stroke-width="11"/>
+<path d="M400 360H640M400 460H640M400 560H640" stroke="#fff" stroke-width="11"/>
+</g>
+<circle cx="514" cy="360" r="16" fill="#fff"/><circle cx="514" cy="560" r="16" fill="#fff"/>
+</svg>
