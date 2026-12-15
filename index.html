@@ -169,7 +169,8 @@ nav .btn{white-space:nowrap}
 .present{background:var(--p1);border:1px solid var(--line);border-radius:32px;padding:clamp(28px,5vw,72px);position:relative;overflow:hidden}
 .present::after{content:"";position:absolute;right:-10%;top:-30%;width:60%;height:120%;background:radial-gradient(closest-side,rgba(255,201,60,.10),transparent);pointer-events:none}
 .present .split{position:relative;z-index:1}
-.present .tagline{margin-bottom:14px}
+.ribbon{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 18px 0 12px;margin-bottom:18px;background:var(--y);color:var(--on-y);font-size:13px;font-weight:700;letter-spacing:.01em;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%);border-radius:6px 0 0 6px}
+.ribbon::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--on-y)}
 .tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .tool{border:1px solid var(--line);border-radius:22px;padding:28px;background:var(--bg);display:flex;flex-direction:column;gap:10px;min-height:200px}
 .tool.on{background:var(--p1)}
@@ -200,7 +201,7 @@ nav .btn{white-space:nowrap}
 <section id="riser" class="sec" style="padding-top:0"><div class="wrap">
  <div class="present"><div class="split">
   <div>
-   <div class="tagline"><img src="mpt_symbol.svg" alt="" width="21" height="22">Música para Todos presenta</div>
+   <span class="ribbon">Nuevo producto</span>
    <div class="prod"><svg class="pick" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5C61 5 95 47 94 69C93 89 73 96 50 96C27 96 7 89 6 69C5 47 39 5 50 5Z" fill="#ffc93c"/><path d="M30 70L50 48L70 70" fill="none" stroke="#1c1400" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>Riser</div>
    <h2>Tú tocas. Riser hace lo demás.</h2>
    <p class="lead" style="margin-top:20px">El estudio para músicos que quieren producir sus videos más rápido, subirlos a sus plataformas y crecer en su carrera.</p>
