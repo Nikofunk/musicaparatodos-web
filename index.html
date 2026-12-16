@@ -136,13 +136,15 @@ footer a:hover{color:var(--ink)}
 .reels figure{margin:0}
 .reels video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;border:1px solid var(--line);background:#000}
 .reels figcaption{margin-top:12px;font-size:15px;color:#d3dde6}
+.reels.wide{grid-template-columns:repeat(2,minmax(0,1fr))}.reels.wide video{aspect-ratio:16/9}
+.subhead{margin:56px 0 20px}.subhead h3{margin:0 0 6px;font-size:22px}.subhead p{margin:0;color:#b8c4cf}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--line)}
 .steps li{padding-top:24px}
 .steps span{font-size:14px;color:var(--dim)}
 .steps h3{margin-top:10px}
 .steps p{color:var(--mute);margin-top:6px;font-size:16px}
 @media (max-width:980px){.bens{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:760px){.bens,.steps{grid-template-columns:minmax(0,1fr)}.reels{grid-template-columns:repeat(3,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.reels figure{scroll-snap-align:start}.hero2 .phone{order:2}}
+@media (max-width:760px){.bens,.steps{grid-template-columns:minmax(0,1fr)}.reels{grid-template-columns:repeat(3,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.reels figure{scroll-snap-align:start}.reels.wide{grid-template-columns:minmax(0,1fr);overflow:visible}.hero2 .phone{order:2}}
 
 .biglock{justify-self:center;display:grid;justify-items:center;gap:22px}.biglock img{width:min(220px,50vw);height:auto}.biglock b{font-size:clamp(26px,2.6vw,34px);font-weight:700;letter-spacing:-.02em}.biglock b i{font-style:normal;color:var(--b)}
 @media (max-width:760px){.biglock{order:-1}}
@@ -236,6 +238,11 @@ nav .btn{white-space:nowrap}
   <figure><video src="v_foreva.mp4" poster="v_foreva.jpg" muted loop playsinline preload="none" aria-label="For eva de Camilo en guitarra acústica con acordes"></video><figcaption>For eva · acordes</figcaption></figure>
   <figure><video src="v_stars.mp4" poster="v_stars.jpg" muted loop playsinline preload="none" aria-label="Stars de Switchfoot con tab y acordes"></video><figcaption>Stars · tab y acordes</figcaption></figure>
   <figure><video src="v_ocome.mp4" poster="v_ocome.jpg" muted loop playsinline preload="none" aria-label="O come all ye faithful, solo con partitura y tab"></video><figcaption>O come all ye faithful · partitura y tab</figcaption></figure>
+ </div>
+ <div class="subhead"><h3>También en horizontal</h3><p>El mismo proyecto, exportado en 16:9 para YouTube.</p></div>
+ <div class="reels wide">
+  <figure><video src="h_ocome.mp4" poster="h_ocome.jpg" muted loop playsinline preload="none" aria-label="O come all ye faithful en horizontal con acordes y tab"></video><figcaption>O come all ye faithful · 16:9</figcaption></figure>
+  <figure><video src="h_stars.mp4" poster="h_stars.jpg" muted loop playsinline preload="none" aria-label="Stars de Switchfoot en horizontal con tab y acordes"></video><figcaption>Stars · 16:9</figcaption></figure>
  </div>
 </div></section>
 
